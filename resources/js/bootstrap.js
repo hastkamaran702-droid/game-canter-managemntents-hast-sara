@@ -11,7 +11,7 @@ window.ModalManager = {
             modal.dispatchEvent(new CustomEvent('open-modal'));
         }
     },
-    // 
+    //      .
     close(modalId) {
         const modal = document.getElementById(modalId);
         if (modal) {
