@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/usr/bin/php8.4",
+            "args": [
+                "/home/aso/PhpstormProjects/gamecenter_management/artisan",
+                "boost:mcp"
+            ]
+        }
+        
+    }
+}
